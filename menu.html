@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | Mandazi Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #FFB703;
+            --brown: #603808;
+            --cream: #FFFDF5;
+            --dark: #222;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--cream); color: #333; }
+
+        /* NAVIGATION */
+        .navbar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 8%; background: var(--brown); color: white;
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 24px; font-weight: bold; font-family: 'Montserrat'; }
+        .logo span { color: var(--gold); }
+        nav a { color: white; text-decoration: none; margin-left: 25px; font-weight: 600; text-transform: uppercase; font-size: 13px; transition: 0.3s; }
+        nav a:hover, nav a.active { color: var(--gold); }
+
+        /* MENU HEADER */
+        .menu-banner {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/flyer.jpg');
+            background-size: cover; background-position: center;
+            height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+            color: white; text-align: center;
+        }
+        .menu-banner h1 { font-family: 'Montserrat'; font-size: 3.5rem; }
+        .menu-banner p { font-size: 1.2rem; color: var(--gold); letter-spacing: 2px; }
+
+        /* MENU GRID */
+        .menu-container {
+            max-width: 1200px; margin: 60px auto; padding: 0 20px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px;
+        }
+
+        .menu-card {
+            background: white; border-radius: 20px; overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05); transition: 0.4s ease;
+            border: 1px solid #eee;
+        }
+        .menu-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+
+        .snack-box { width: 100%; height: 250px; overflow: hidden; }
+        .snack-box img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .menu-card:hover .snack-box img { transform: scale(1.1); }
+
+        .snack-details { padding: 30px; text-align: center; }
+        .snack-details h3 { color: var(--brown); font-family: 'Montserrat'; font-size: 1.5rem; margin-bottom: 10px; }
+        .snack-details p { color: #777; font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px; }
+        
+        .price-circle {
+            background: var(--gold); color: var(--brown);
+            padding: 10px 20px; border-radius: 50px; font-weight: 700;
+            display: inline-block; margin-bottom: 25px;
+        }
+
+        .order-now-btn {
+            display: block; width: 100%; padding: 15px;
+            background: var(--brown); color: white; text-decoration: none;
+            font-weight: 600; border-radius: 10px; transition: 0.3s;
+        }
+        .order-now-btn:hover { background: var(--gold); color: var(--brown); }
+
+        /* FOOTER */
+        .main-footer { background: var(--dark); color: #ccc; padding: 60px 8% 20px; margin-top: 80px; }
+        .footer-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .footer-bottom { text-align: center; border-top: 1px solid #333; margin-top: 40px; padding-top: 20px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MANDAZI <span>HUB</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Order Now</a>
+        </nav>
+    </header>
+
+    <section class="menu-banner">
+        <p>FRESHLY BAKED & FRIED</p>
+        <h1>Our Menu</h1>
+    </section>
+
+    <div class="menu-container">
+        <div class="menu-card">
+            <div class="snack-box">
+                <img src="images/manda.jpg.jpeg" alt="Golden Mandazi">
+            </div>
+            <div class="snack-details">
+                <h3>Golden Mandazi</h3>
+                <p>Authentic Ugandan mandazi, soft and infused with a hint of cardamom. Perfect with morning tea.</p>
+                <div class="price-circle">UGX 1,000 / Piece</div>
+                <a href="contact.html" class="order-now-btn">Add to Order</a>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <div class="snack-box">
+                <img src="images/tins.jpg.jpeg" alt="Crunchy Daddies">
+            </div>
+            <div class="snack-details">
+                <h3>Crunchy Daddies</h3>
+                <p>Our signature bite-sized snacks. Perfectly crunchy, sweet, and impossible to have just one!</p>
+                <div class="price-circle">UGX 15,000 / Tin</div>
+                <a href="contact.html" class="order-now-btn">Add to Order</a>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <div class="snack-box">
+                <img src="images/sumbi.jpg.jpeg" alt="Sumbis">
+            </div>
+            <div class="snack-details">
+                <h3>Handmade Sumbis</h3>
+                <p>A savory alternative with a spiced filling and a thin, crispy crust fried to a rich gold.</p>
+                <div class="price-circle">UGX 2,000 / Piece</div>
+                <a href="contact.html" class="order-now-btn">Add to Order</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>MANDAZI <span>HUB</span></h3>
+                <p>Quality snacks for every occasion. Freshness guaranteed.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <p>Mbarara, Uganda<br>+256 757407685</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mandazi Hub. All Rights Reserved| Simply soft, Simply sweet.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mandazi Hub | Fresh & Crunchy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #FFB703;
+            --brown: #603808;
+            --cream: #FFFDF5;
+            --dark: #222;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--cream); overflow-x: hidden; }
+
+        /* NAVIGATION */
+        .navbar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 8%; background: var(--brown); color: white;
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 24px; font-weight: bold; font-family: 'Montserrat'; }
+        .logo span { color: var(--gold); }
+        nav a { color: white; text-decoration: none; margin-left: 25px; font-weight: 600; font-size: 14px; text-transform: uppercase; }
+
+        /* VIDEO BACKGROUND SECTION */
+        .hero-video-container {
+            position: relative;
+            width: 100%;
+            height: 85vh;
+            background: black;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #bg-video {
+            position: absolute;
+            top: 50%; left: 50%;
+            min-width: 100%; min-height: 100%;
+            width: auto; height: auto;
+            transform: translateX(-50%) translateY(-50%);
+            object-fit: cover;
+            z-index: 1;
+            opacity: 0.7; /* Makes text easier to read */
+        }
+
+        .hero-overlay {
+            position: relative;
+            z-index: 10;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-overlay h1 { font-size: 3.5rem; font-family: 'Montserrat'; }
+        .hero-overlay h1 span { color: var(--gold); }
+        
+        .btn {
+            margin-top: 25px; padding: 15px 35px; background: var(--gold);
+            color: var(--brown); text-decoration: none; font-weight: bold;
+            border-radius: 50px; display: inline-block; transition: 0.3s;
+        }
+        .btn:hover { background: white; transform: scale(1.05); }
+
+        /* FOOTER (Professional Outlook) */
+        .main-footer { background: var(--dark); color: #ccc; padding: 60px 8% 20px; margin-top: 50px; }
+        .footer-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .footer-column h3 { color: white; margin-bottom: 20px; }
+        .footer-column h3 span { color: var(--gold); }
+        .footer-bottom { text-align: center; margin-top: 50px; padding-top: 20px; border-top: 1px solid #333; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MANDAZI <span>HUB</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Order Now</a>
+        </nav>
+    </header>
+
+    <section class="hero-video-container">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="video/snacks.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="hero-overlay">
+            <h1>Freshly Fried. <br><span>Perfectly Crunchy.</span></h1>
+            <p>Experience the authentic taste of Mandazi Hub.</p>
+            <a href="contact.html" class="btn">PLACE AN ORDER</a>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>MANDAZI <span>HUB</span></h3>
+                <p>Quality snacks for every occasion. Freshness guaranteed.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <p>Mbarara, Uganda<br>+256 757407685</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mandazi Hub. All Rights Reserved| Simply soft, Simply sweet.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

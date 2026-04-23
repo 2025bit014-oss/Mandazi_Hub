@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now | Mandazi Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #FFB703;
+            --brown: #603808;
+            --cream: #FFFDF5;
+            --dark: #222;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--cream); color: #333; }
+
+        /* NAVIGATION */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: var(--brown);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo { font-size: 24px; font-weight: bold; letter-spacing: 1px; font-family: 'Montserrat'; }
+        .logo span { color: var(--gold); }
+        nav a { color: white; text-decoration: none; margin-left: 25px; font-weight: 600; text-transform: uppercase; font-size: 14px; }
+
+        /* CONTACT HEADER */
+        .contact-hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/4051610/pexels-photo-4051610.jpeg');
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* FORM SECTION */
+        .form-container {
+            max-width: 800px;
+            margin: -50px auto 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .form-container h2 { color: var(--brown); margin-bottom: 25px; text-align: center; }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; color: var(--brown); font-size: 0.9rem; }
+        
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        .full-width { grid-column: span 2; }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--gold);
+            color: var(--brown);
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .submit-btn:hover { background: var(--brown); color: white; }
+
+        /* FOOTER (Same as Index) */
+        .main-footer { background: var(--dark); color: #ccc; padding: 60px 8% 20px; margin-top: 50px; }
+        .footer-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .footer-column h3 { color: white; margin-bottom: 20px; }
+        .footer-column h3 span { color: var(--gold); }
+        .footer-bottom { text-align: center; margin-top: 50px; padding-top: 20px; border-top: 1px solid #333; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MANDAZI <span>HUB</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">The Hub</a>
+            <a href="contact.html">Order Now</a>
+        </nav>
+    </header>
+
+    <section class="contact-hero">
+        <h1>Place Your Order</h1>
+    </section>
+
+    <div class="form-container">
+        <h2>Order Details</h2>
+        <form action="https://formspree.io/f/mzdyklja" method="POST">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>YOUR NAME</label>
+                    <input type="text" name="Customer_Name" placeholder="Enter full name" required>
+                </div>
+                <div class="form-group">
+                    <label>PHONE NUMBER</label>
+                    <input type="text" name="Phone" placeholder="07..." required>
+                </div>
+                <div class="form-group">
+                    <label>SELECT SNACK</label>
+                    <select name="Snack_Type">
+                        <option value="Mandazi">Golden Mandazi</option>
+                        <option value="Daddies">Crunchy Daddies</option>
+                        <option value="Both">Both Mixed</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>QUANTITY (KGs or Pieces)</label>
+                    <input type="text" name="Quantity" placeholder="e.g. 5kg or 50 pieces" required>
+                </div>
+                <div class="form-group full-width">
+                    <label>DELIVERY ADDRESS</label>
+                    <input type="text" name="Address" placeholder="Where should we bring them?" required>
+                </div>
+                <div class="form-group full-width">
+                    <label>SPECIAL INSTRUCTIONS</label>
+                    <textarea name="Message" rows="4" placeholder="Any special requests?"></textarea>
+                </div>
+            </div>
+
+            <input type="hidden" name="_next" value="https://2025bit014-oss.github.io/Bash_Tours_and_Travel_Company/index.html">
+            
+            <button type="submit" class="submit-btn">SEND ORDER INQUIRY</button>
+        </form>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>MANDAZI <span>HUB</span></h3>
+                <p>Quality snacks for every occasion. Freshness guaranteed.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <p>Mbarara, Uganda<br>+256 757407685</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mandazi Hub. All Rights Reserved| Simply soft, Simply sweet.</p>
+        </div>
+    </footer>
+</body>
+</html>

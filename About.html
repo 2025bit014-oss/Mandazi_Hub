@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | Mandazi Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #FFB703;
+            --brown: #603808;
+            --cream: #FFFDF5;
+            --dark: #222;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--cream); color: #333; }
+
+        /* NAVIGATION */
+        .navbar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 8%; background: var(--brown); color: white;
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 24px; font-weight: bold; font-family: 'Montserrat'; }
+        .logo span { color: var(--gold); }
+        nav a { color: white; text-decoration: none; margin-left: 25px; font-weight: 600; text-transform: uppercase; font-size: 14px; }
+
+        /* STORY HEADER */
+        .story-hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/flyer.jpg');
+            background-size: cover; background-position: center;
+            height: 350px; display: flex; align-items: center; justify-content: center;
+            color: white; text-align: center;
+        }
+
+        /* VIDEO SHOWCASE SECTION */
+        .video-showcase {
+            display: flex; align-items: center; justify-content: center;
+            padding: 80px 10%; gap: 50px; flex-wrap: wrap;
+        }
+
+        .video-box {
+            flex: 1; min-width: 300px; max-width: 500px;
+            border-radius: 15px; overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .video-box video { width: 100%; display: block; }
+
+        .story-text { flex: 1; min-width: 300px; }
+        .story-text h2 { color: var(--brown); font-size: 2.5rem; margin-bottom: 20px; font-family: 'Montserrat'; }
+        .story-text p { line-height: 1.8; margin-bottom: 20px; color: #555; }
+
+        /* STATS SECTION */
+        .stats {
+            background: var(--gold);
+            padding: 50px 10%;
+            display: flex; justify-content: space-around;
+            text-align: center; color: var(--brown);
+        }
+        .stat-item h3 { font-size: 2.5rem; }
+
+        /* FOOTER */
+        .main-footer { background: var(--dark); color: #ccc; padding: 60px 8% 20px; margin-top: 50px; }
+        .footer-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .footer-bottom { text-align: center; margin-top: 50px; padding-top: 20px; border-top: 1px solid #333; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MANDAZI <span>HUB</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="About.html" style="color: var(--gold);">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Order Now</a>
+        </nav>
+    </header>
+
+    <section class="story-hero">
+        <div>
+            <h1>The Passion Behind the Crunch</h1>
+            <p>From a small kitchen to the heart of the city.</p>
+        </div>
+    </section>
+
+    <section class="video-showcase">
+        <div class="video-box">
+            <video autoplay muted loop playsinline>
+                <source src="video/howtomake.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="story-text">
+            <h2>How We Make It</h2>
+            <p>We take pride in our process. Every Mandazi is hand-kneaded, spiced with fresh cardamom, and fried at the perfect temperature to ensure that signature golden crust and soft center.</p>
+            <p>Our Daddies follow a secret recipe that has been passed down, ensuring they remain the crunchiest snacks you've ever tasted.</p>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-item">
+            <h3>100%</h3>
+            <p>Fresh Ingredients</p>
+        </div>
+        <div class="stat-item">
+            <h3>1000+</h3>
+            <p>Happy Clients</p>
+        </div>
+        <div class="stat-item">
+            <h3>Daily</h3>
+            <p>Fresh Deliveries</p>
+        </div>
+    </section>
+
+     <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>MANDAZI <span>HUB</span></h3>
+                <p>Quality snacks for every occasion. Freshness guaranteed.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <p>Mbarara, Uganda<br>+256 757407685</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mandazi Hub. All Rights Reserved| Simply soft, Simply sweet.</p>
+        </div>
+    </footer>
+</body>
+</html>
